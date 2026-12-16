@@ -31,7 +31,8 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://skill-track-sih-2026-3b7e.vercel.app"
+        "https://skill-track-sih-2026-3b7e.vercel.app",
+        "https://tanishka-td.github.io",
     ],
     allow_credentials=True,
     allow_methods=["*"],
