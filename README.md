@@ -4,6 +4,8 @@ SkillTrack is a longitudinal outcome-tracking platform for government skilling p
 
 Built for Smart India Hackathon 2026.
 
+**Live demo:** [tanishka-td.github.io/SkillTrack_SIH2026](https://tanishka-td.github.io/SkillTrack_SIH2026/)
+
 ## What it does
 
 - **Trainee view:** profile, training history, certification status, follow-ups, and job matches.
