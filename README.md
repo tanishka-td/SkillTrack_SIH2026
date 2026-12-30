@@ -91,6 +91,6 @@ The browser calls the API cross-origin, so the API's CORS allow-list in `api/api
 
 ## Who built what
 
-- **Tanishka Dass** ([@tanishka-td](https://github.com/tanishka-td)): the FastAPI service, the analytics and ML modules, the database build and synthetic data generator, the Docker image, most of the frontend pages, and the deployment setup.
+- **Tanishka Dass** ([@tanishka-td](https://github.com/tanishka-td)): the FastAPI service, the analytics and ML modules, the database build and synthetic data generator, the Docker image, and the deployment setup.
 - **[@sharmashres](https://github.com/sharmashres)**: the landing page, and the trainee training and help pages and their styling.
 - **Sanskriti Kotnala** ([@kotnalasanskriti](https://github.com/kotnalasanskriti)): the government login and government dashboard pages and their styling.
